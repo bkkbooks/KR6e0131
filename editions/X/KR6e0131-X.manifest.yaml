@@ -1,0 +1,248 @@
+canonical_identifier: bkk:krp/KR6e0131/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0131/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勸發菩提心文
+  identifiers:
+    krp: KR6e0131
+    cbeta: X58n1010
+    cbeta_old_id: X58n1010
+    authorityid: CA0002614
+    json_key: X1010
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1010.xml
+    old_id: X58n1010
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0131_000-X.yaml, hash: 'sha256:aba235c334d16664d3485a0fcdd067eda308742f8cada807358ea6894aae3d43'}
+  - {seq: 1, filename: KR6e0131_001-X.yaml, hash: 'sha256:d380e39d3fbc698aa38096ac54c4c8c6ca6bc632b6a8a36c7bef1312d6193e49'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0131_000-X.markers.yaml, hash: 'sha256:b56bfd9a412dbb9a163f199362d12b1a12d6d75949a0607e2e55eeefebfafa71'}
+  - {seq: 1, role: markers, filename: assets/KR6e0131_001-X.markers.yaml, hash: 'sha256:9984e25e5e1bc51a90f3a13f454305c14246a550eecd7edcb1e653580e8b4d26'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0131_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1010-A 勸發菩提心文序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4614
+  label: 普勸僧俗發菩提心文
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-2
+    span:
+    - body
+    - 116
+    - 116
+  label: 初明菩提名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-3
+    span:
+    - body
+    - 219
+    - 219
+  label: 次明菩提心體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-4
+    span:
+    - body
+    - 577
+    - 577
+  label: 次明三心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-5
+    span:
+    - body
+    - 951
+    - 951
+  label: 次明五誓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-6
+    span:
+    - body
+    - 1058
+    - 1058
+  label: 次勸常持菩提心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-7
+    span:
+    - body
+    - 1159
+    - 1159
+  label: 次勸度脫眾生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-8
+    span:
+    - body
+    - 1247
+    - 1247
+  label: 次勸積集福德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-9
+    span:
+    - body
+    - 1351
+    - 1351
+  label: 次勸修學佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-10
+    span:
+    - body
+    - 1454
+    - 1454
+  label: 次勸親事諸佛善知識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-11
+    span:
+    - body
+    - 1570
+    - 1570
+  label: 次勸修唯求佛果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-12
+    span:
+    - body
+    - 1694
+    - 1694
+  label: 次勸結菩提道俗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-13
+    span:
+    - body
+    - 1810
+    - 1810
+  label: 次勸通圓頓經典
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-14
+    span:
+    - body
+    - 1947
+    - 1947
+  label: 次明一切助菩提法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-15
+    span:
+    - body
+    - 2516
+    - 2516
+  label: 次明菩薩四懈怠法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-16
+    span:
+    - body
+    - 2692
+    - 2692
+  label: 次明菩薩四速疾法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-17
+    span:
+    - body
+    - 2797
+    - 2797
+  label: 次明發菩提心功德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-18
+    span:
+    - body
+    - 3857
+    - 3857
+  label: 次通凡聖差別疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-19
+    span:
+    - body
+    - 4449
+    - 4449
+  label: No. 1010-B
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0131_X_001-mulu-20
+    span:
+    - body
+    - 4522
+    - 4522
+  label: No. 1010-C
+  type: mulu
+  level: 1
+hash: sha256:6d5984f66671689fe01b32975d1f767c84c4763eb4bd3a6c522fcaeeb7dce0eb
