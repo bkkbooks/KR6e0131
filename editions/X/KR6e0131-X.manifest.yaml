@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6e0131_000-X.yaml, hash: 'sha256:aba235c334d16664d3485a0fcdd067eda308742f8cada807358ea6894aae3d43'}
+  - {seq: 0, filename: KR6e0131_000-X.yaml, hash: 'sha256:c6f6b66219406694b22f40fe112e12c38470e95e45937660d75106b621c3dbd1'}
   - {seq: 1, filename: KR6e0131_001-X.yaml, hash: 'sha256:d380e39d3fbc698aa38096ac54c4c8c6ca6bc632b6a8a36c7bef1312d6193e49'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0131_000-X.markers.yaml, hash: 'sha256:b56bfd9a412dbb9a163f199362d12b1a12d6d75949a0607e2e55eeefebfafa71'}
+  - {seq: 0, role: markers, filename: assets/KR6e0131_000-X.markers.yaml, hash: 'sha256:a6d8d6ae6b02e2cd54df4fbc7db63f37f2401cc6376cc1a12719dec3b26e1d21'}
   - {seq: 1, role: markers, filename: assets/KR6e0131_001-X.markers.yaml, hash: 'sha256:9984e25e5e1bc51a90f3a13f454305c14246a550eecd7edcb1e653580e8b4d26'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6e0131_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1010-A 勸發菩提心文序
@@ -245,4 +245,4 @@ table_of_contents:
   label: No. 1010-C
   type: mulu
   level: 1
-hash: sha256:6d5984f66671689fe01b32975d1f767c84c4763eb4bd3a6c522fcaeeb7dce0eb
+hash: sha256:011c83ccd43bc37f38777343e055dfa047e526a01431f5b79054fad0580fd5cb
